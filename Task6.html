@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Hello thee we are doing task 6</h1>
+    <script>
+        let TrafficLights = (Light) => {
+
+            switch (Light){
+
+                case "Red":
+                    console.log("Stop");
+                    break;
+                
+                case "Yellow":
+                    console.log("Get Ready");
+                    // here there is contiue because we did not but a break so 
+                    // When Yello is entered it will show Get Ready and Go
+                    
+                case "Green":
+                    console.log("Go");
+                    break;
+            }
+        }
+
+        TrafficLights("Yellow");
+    </script>
+</body>
+</html>
