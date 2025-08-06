@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Hello there we are doing task 5</h1>
+    <script>
+        let TrafficLights = (Light) => {
+            if (Light === "Red"){
+                console.log("Stop");
+            }else if(Light === "Yellow"){
+                console.log("Get Ready");
+            }else if(Light === "Green"){
+                console.log("Go");
+            }
+        }
+
+
+        let TrafficLights2 = (Light) => {
+
+            switch (Light){
+
+                case "Red":
+                    console.log("Stop");
+                    break;
+                
+                case "Yellow":
+                    console.log("Get Ready");
+                    break;
+                
+                case "Green":
+                    console.log("Go");
+                    break;
+            }
+        }
+
+        TrafficLights("Green");
+        TrafficLights2("Red");
+        
+    </script>
+</body>
+</html>
